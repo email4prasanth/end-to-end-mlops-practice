@@ -1,0 +1,48 @@
+{
+    "best_model": "gradientboost",
+    "best_f1_score": 0.4760892667375133,
+    "all_results": {
+        "logistic_regression": {
+            "f1-score": 0.0,
+            "acc-score": 0.6132723112128147,
+            "recall-score": 0.0,
+            "prec-score": 0.0
+        },
+        "decision_tree": {
+            "f1-score": 0.46543330087633883,
+            "acc-score": 0.5812356979405034,
+            "recall-score": 0.4714003944773176,
+            "prec-score": 0.4596153846153846
+        },
+        "random_forest": {
+            "f1-score": 0.47277227722772275,
+            "acc-score": 0.6750572082379863,
+            "recall-score": 0.3767258382642998,
+            "prec-score": 0.6345514950166113
+        },
+        "svm": {
+            "f1-score": 0.4334705075445816,
+            "acc-score": 0.6849733028222731,
+            "recall-score": 0.3116370808678501,
+            "prec-score": 0.7117117117117117
+        },
+        "knn": {
+            "f1-score": 0.4568868980963046,
+            "acc-score": 0.6300533943554538,
+            "recall-score": 0.40236686390532544,
+            "prec-score": 0.5284974093264249
+        },
+        "naive_bayes": {
+            "f1-score": 0.3070539419087137,
+            "acc-score": 0.6178489702517163,
+            "recall-score": 0.21893491124260356,
+            "prec-score": 0.5138888888888888
+        },
+        "gradientboost": {
+            "f1-score": 0.4760892667375133,
+            "acc-score": 0.623951182303585,
+            "recall-score": 0.4418145956607495,
+            "prec-score": 0.5161290322580645
+        }
+    }
+}

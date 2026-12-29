@@ -1,0 +1,13 @@
+{
+    "metrics": {
+        "f1-score": 0.4760892667375133,
+        "acc-score": 0.623951182303585,
+        "recall-score": 0.4418145956607495,
+        "prec-score": 0.5161290322580645
+    },
+    "params": {
+        "n_estimators": 1000,
+        "test_size": 0.4,
+        "model_name": "gradientboost"
+    }
+}

@@ -1,0 +1,12 @@
+{
+    "metrics": {
+        "f1-score": 0.9940828402366864,
+        "acc-score": 0.9954233409610984,
+        "recall-score": 0.9940828402366864,
+        "prec-score": 0.9940828402366864
+    },
+    "params": {
+        "n_estimators": 1000,
+        "test_size": 0.4
+    }
+}

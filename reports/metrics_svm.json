@@ -1,0 +1,13 @@
+{
+    "metrics": {
+        "f1-score": 0.4334705075445816,
+        "acc-score": 0.6849733028222731,
+        "recall-score": 0.3116370808678501,
+        "prec-score": 0.7117117117117117
+    },
+    "params": {
+        "n_estimators": 1000,
+        "test_size": 0.4,
+        "model_name": "svm"
+    }
+}

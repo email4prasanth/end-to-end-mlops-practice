@@ -1,0 +1,13 @@
+{
+    "metrics": {
+        "f1-score": 0.3070539419087137,
+        "acc-score": 0.6178489702517163,
+        "recall-score": 0.21893491124260356,
+        "prec-score": 0.5138888888888888
+    },
+    "params": {
+        "n_estimators": 1000,
+        "test_size": 0.4,
+        "model_name": "naive_bayes"
+    }
+}

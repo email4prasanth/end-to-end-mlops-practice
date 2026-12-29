@@ -1,0 +1,13 @@
+{
+    "metrics": {
+        "f1-score": 0.4568868980963046,
+        "acc-score": 0.6300533943554538,
+        "recall-score": 0.40236686390532544,
+        "prec-score": 0.5284974093264249
+    },
+    "params": {
+        "n_estimators": 1000,
+        "test_size": 0.4,
+        "model_name": "knn"
+    }
+}

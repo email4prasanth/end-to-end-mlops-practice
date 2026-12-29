@@ -1,0 +1,13 @@
+{
+    "metrics": {
+        "f1-score": 0.0,
+        "acc-score": 0.6132723112128147,
+        "recall-score": 0.0,
+        "prec-score": 0.0
+    },
+    "params": {
+        "n_estimators": 1000,
+        "test_size": 0.4,
+        "model_name": "logistic_regression"
+    }
+}
