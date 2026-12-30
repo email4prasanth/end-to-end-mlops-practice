@@ -111,3 +111,23 @@ stages:
       hash: md5
       md5: b46964e9eaf4d8e2f453f7bee9f32a64
       size: 15727
+  model-registry:
+    cmd: py -m src.models.model_registry
+    deps:
+    - path: .\params_hp_mean.yaml
+      hash: md5
+      md5: 8decc3483866188953fdec8836a248fb
+      size: 702
+    - path: .\reports\model_info.json
+      hash: md5
+      md5: ed8e666d03f9e4fdf9ec67247a2465b9
+      size: 641
+    - path: .\src\models\model_registry.py
+      hash: md5
+      md5: b41ea6b9ba3183d8afc0c4fa33d7ca83
+      size: 2331
+    outs:
+    - path: .\reports\registered_model_info.json
+      hash: md5
+      md5: 9f7b9f28b024ebe190cde4fd075fd1ef
+      size: 293

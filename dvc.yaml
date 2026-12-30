@@ -39,3 +39,11 @@ stages:
     - .\reports\tuned_confusion_matrix.png
     metrics:
     - .\reports\metrics.json
+  model-registry:
+    cmd: py -m src.models.model_registry
+    deps:
+    - .\params_hp_mean.yaml
+    - .\reports\model_info.json
+    - .\src\models\model_registry.py
+    outs:
+    - .\reports\registered_model_info.json

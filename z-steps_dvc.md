@@ -45,3 +45,8 @@ dvc stage add --force `
 --metrics .\reports\metrics.json `
 py -m src.models.model_evalution
 ```
+- update src\models\model_registry.py
+```sh
+```
+6. src\models\model_stage.py so that it should allign with experiments_trail\08_best_model_hp_all_comb_mod_reg.py
+7. src\models\model_predict.py

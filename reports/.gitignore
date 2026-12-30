@@ -3,3 +3,4 @@
 /baseline_confusion_matrix.png
 /tuned_confusion_matrix.png
 /model_info.json
+/registered_model_info.json
