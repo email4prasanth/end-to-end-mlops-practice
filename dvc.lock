@@ -1,0 +1,15 @@
+schema: '2.0'
+stages:
+  data-collection:
+    cmd: py .\src\data\data_collection.py
+    deps:
+    - path: .\src\data\data_collection.py
+      hash: md5
+      md5: d8c54f63f9adbc946064b8aa618fc99e
+      size: 1124
+    outs:
+    - path: .\data\raw\
+      hash: md5
+      md5: 200b238aea9bd0435d460157ba55660d.dir
+      size: 525292
+      nfiles: 2
