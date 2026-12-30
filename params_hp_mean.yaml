@@ -1,3 +1,4 @@
+registered_model_name: water_potability
 test_size: 0.4
 random_state: 22
 cv: 5

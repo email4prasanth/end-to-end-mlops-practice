@@ -1,0 +1,30 @@
+{
+  "winner": "decision_tree",
+  "baseline_cv_f1": {
+    "logistic_regression": 0.03529028834180005,
+    "decision_tree": 0.46641285829986867,
+    "random_forest": 0.4455084929167499,
+    "svm": 0.4147594770607276,
+    "knn": 0.4457715045837924,
+    "naive_bayes": 0.3524905731786904,
+    "gradientboost": 0.379488167186912
+  },
+  "best_params": {
+    "max_depth": 20,
+    "min_samples_leaf": 5
+  },
+  "tuned_cv_f1": 0.466810760832214,
+  "baseline": {
+    "accuracy": 0.5690312738367659,
+    "precision": 0.4509090909090909,
+    "recall": 0.48532289628180036,
+    "f1": 0.46748350612629597
+  },
+  "tuned": {
+    "accuracy": 0.6003051106025934,
+    "precision": 0.4870259481037924,
+    "recall": 0.4774951076320939,
+    "f1": 0.48221343873517786
+  },
+  "test_f1_change": 0.01472993260888189
+}
