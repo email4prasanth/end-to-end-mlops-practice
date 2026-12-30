@@ -1,0 +1,27 @@
+test_size: 0.4
+random_state: 22
+cv: 5
+grids:
+  logistic_regression:
+    C: [0.1, 1, 10]
+    class_weight: [null, balanced]
+  decision_tree:
+    max_depth: [null, 5, 10, 20]
+    min_samples_leaf: [1, 5]
+  random_forest:
+    n_estimators: [100, 200, 500]
+    max_depth: [null, 10, 20]
+    class_weight: [null, balanced]
+  svm:
+    C: [0.1, 1, 10]
+    gamma: [scale, 0.01, 0.1]
+    class_weight: [null, balanced]
+  knn:
+    n_neighbors: [3, 5, 7, 11]
+    weights: [uniform, distance]
+  naive_bayes:
+    var_smoothing: [1.0e-11, 1.0e-9, 1.0e-7, 1.0e-5]
+  gradientboost:
+    n_estimators: [100, 200, 500]
+    max_depth: [3, 5, 7]
+    learning_rate: [0.01, 0.1, 0.2]
