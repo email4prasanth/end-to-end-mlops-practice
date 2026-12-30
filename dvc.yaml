@@ -5,3 +5,37 @@ stages:
     - .\src\data\data_collection.py
     outs:
     - .\data\raw\
+  data-preprocessing:
+    cmd: py -m src.data.data_preprocessing
+    deps:
+    - .\data\raw\
+    - .\src\data\data_preprocessing.py
+    outs:
+    - .\data\processed\
+  model-building:
+    cmd: py -m src.models.model_building
+    deps:
+    - .\data\processed\train_processed_data.csv
+    - .\params_hp_mean.yaml
+    - .\src\data\data_collection.py
+    - .\src\data\data_preprocessing.py
+    - .\src\models\model_building.py
+    outs:
+    - .\model\best_model_after_tuning.pkl
+    - .\model\best_model_before_tuning.pkl
+    - .\reports\experiment_info.json
+  model-evalution:
+    cmd: py -m src.models.model_evalution
+    deps:
+    - .\data\processed\test_processed_data.csv
+    - .\data\processed\train_processed_data.csv
+    - .\model\best_model_after_tuning.pkl
+    - .\model\best_model_before_tuning.pkl
+    - .\reports\experiment_info.json
+    - .\src\models\model_evalution.py
+    outs:
+    - .\reports\baseline_confusion_matrix.png
+    - .\reports\model_info.json
+    - .\reports\tuned_confusion_matrix.png
+    metrics:
+    - .\reports\metrics.json

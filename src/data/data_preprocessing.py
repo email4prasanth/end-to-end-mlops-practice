@@ -34,4 +34,13 @@ def prepare_data(data: pd.DataFrame) -> pd.DataFrame:
 def main(root=ROOT):
     raw = root / "data" / "raw"
     processed = root / "data" / "processed"
-    t
+    train = prepare_data(pd.read_csv(raw / "train_raw_data.csv"))
+    test = prepare_data(pd.read_csv(raw / "test_raw_data.csv"))
+    if set(train.columns) != set(test.columns):
+        raise ValueError("Training and test columns must match.")
+    save_data(train, processed / "train_processed_data.csv")
+    save_data(test[train.columns], processed / "test_processed_data.csv")
+
+
+if __name__ == "__main__":
+    main()

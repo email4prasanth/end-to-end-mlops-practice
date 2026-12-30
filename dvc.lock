@@ -13,3 +13,101 @@ stages:
       md5: 200b238aea9bd0435d460157ba55660d.dir
       size: 525292
       nfiles: 2
+  data-preprocessing:
+    cmd: py -m src.data.data_preprocessing
+    deps:
+    - path: .\data\raw\
+      hash: md5
+      md5: 200b238aea9bd0435d460157ba55660d.dir
+      size: 525292
+      nfiles: 2
+    - path: .\src\data\data_preprocessing.py
+      hash: md5
+      md5: 05c050daa2ff23d7ab5f07bbe55b0aed
+      size: 1667
+    outs:
+    - path: .\data\processed\
+      hash: md5
+      md5: 4f50eb7c2eb1d3fcb57c6a9b602426c4.dir
+      size: 525292
+      nfiles: 2
+  model-building:
+    cmd: py -m src.models.model_building
+    deps:
+    - path: .\data\processed\train_processed_data.csv
+      hash: md5
+      md5: e3d7a57ed54a6a0b41f2c4e2d27846df
+      size: 314575
+    - path: .\params_hp_mean.yaml
+      hash: md5
+      md5: 8decc3483866188953fdec8836a248fb
+      size: 702
+    - path: .\src\data\data_collection.py
+      hash: md5
+      md5: d8c54f63f9adbc946064b8aa618fc99e
+      size: 1124
+    - path: .\src\data\data_preprocessing.py
+      hash: md5
+      md5: 05c050daa2ff23d7ab5f07bbe55b0aed
+      size: 1667
+    - path: .\src\models\model_building.py
+      hash: md5
+      md5: ede9716145d7da16a097b964e1ced3ff
+      size: 5748
+    outs:
+    - path: .\model\best_model_after_tuning.pkl
+      hash: md5
+      md5: a3826a51d0cc4ee0450adc7115079ee0
+      size: 37997
+    - path: .\model\best_model_before_tuning.pkl
+      hash: md5
+      md5: be670d29b88b62e1d4ee63c651f9371d
+      size: 66325
+    - path: .\reports\experiment_info.json
+      hash: md5
+      md5: 1ac91db91fc71d1ea22de511ee666406
+      size: 526
+  model-evalution:
+    cmd: py -m src.models.model_evalution
+    deps:
+    - path: .\data\processed\test_processed_data.csv
+      hash: md5
+      md5: 7c04569fdeee99e331ceffc9b4491abf
+      size: 210717
+    - path: .\data\processed\train_processed_data.csv
+      hash: md5
+      md5: e3d7a57ed54a6a0b41f2c4e2d27846df
+      size: 314575
+    - path: .\model\best_model_after_tuning.pkl
+      hash: md5
+      md5: a3826a51d0cc4ee0450adc7115079ee0
+      size: 37997
+    - path: .\model\best_model_before_tuning.pkl
+      hash: md5
+      md5: be670d29b88b62e1d4ee63c651f9371d
+      size: 66325
+    - path: .\reports\experiment_info.json
+      hash: md5
+      md5: 1ac91db91fc71d1ea22de511ee666406
+      size: 526
+    - path: .\src\models\model_evalution.py
+      hash: md5
+      md5: 0ec9a6789e30e66683b1fd1715f6bcf0
+      size: 3595
+    outs:
+    - path: .\reports\baseline_confusion_matrix.png
+      hash: md5
+      md5: 9f7e2205ea29f64abb9050867c230bdf
+      size: 15938
+    - path: .\reports\metrics.json
+      hash: md5
+      md5: 3803060df59d02a57f100b27d7c1d165
+      size: 820
+    - path: .\reports\model_info.json
+      hash: md5
+      md5: ed8e666d03f9e4fdf9ec67247a2465b9
+      size: 641
+    - path: .\reports\tuned_confusion_matrix.png
+      hash: md5
+      md5: b46964e9eaf4d8e2f453f7bee9f32a64
+      size: 15727
